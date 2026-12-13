@@ -38,7 +38,7 @@
     "fastest-levenshtein": "^1.0.16",
     "fs-extra": "^10.0.0",
     "humanize-duration": "^3.30.0",
-    "mocha": "^11.5.0",
+    "mocha": "^12.0.3",
     "yauzl": "^3.1.1"
   },
   "devDependencies": {
